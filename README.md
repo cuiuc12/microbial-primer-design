@@ -45,7 +45,7 @@ This toolkit is an automated primer design pipeline specifically developed for *
 
 ```bash
 # 克隆仓库 / Clone repository
-git clone https://github.com/YOUR_USERNAME/microbial-primer-design.git
+git clone https://github.com/cuiuc12/microbial-primer-design.git
 cd microbial-primer-design
 
 # 创建conda环境 / Create conda environment
@@ -57,7 +57,7 @@ conda activate primer_design
 
 ```bash
 # 克隆仓库 / Clone repository
-git clone https://github.com/YOUR_USERNAME/microbial-primer-design.git
+git clone https://github.com/cuiuc12/microbial-primer-design.git
 cd microbial-primer-design
 
 # 安装依赖 / Install dependencies
@@ -215,3 +215,4 @@ Issues and pull requests are welcome!
 如有问题，请提交GitHub Issue。
 
 For questions, please submit a GitHub Issue.
+
